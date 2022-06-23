@@ -48,7 +48,7 @@ Python3
    Linux:
    ``python3 bot.py``
    Windows:
-   ```python bot.py``
+   ``python bot.py``
 
 ## 9) **Invite it:**  
    go back to the bot tab and this time go to Oauth2, URL generator, tick applications.commands, bot, then tick these: 
