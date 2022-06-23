@@ -42,7 +42,7 @@ Python3
    save the file in the same folder you cloned and rename it to ``serviceAccountKey.json``
 
 ## 7) **Edit the ``bot.py`` file:**  
-   Open the bot.py file in your favorite IDE/text editor, change the ``Contact``
+   Open the bot.py file in your favorite IDE/text editor, change the ``Contact``, ``HelpURL`` and ``gitrepo``
 
 ## 8) **Run the bot:**  
    Linux:
